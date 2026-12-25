@@ -8,7 +8,7 @@ RumNet is a fan project that aims to keep Rec Room 2024 playable after the shutd
 
 ## 🚧 Status
 
-Work in progress. The server code has not been published yet, so there is nothing to install or run for now.
+Work in progress. The server code is not ready yet, so there is nothing to install or run for now.
 
 ## 🎯 Goals
 
