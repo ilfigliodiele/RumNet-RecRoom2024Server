@@ -33,3 +33,4 @@ Ideas, bug reports and technical notes are welcome: open an issue on this reposi
 ## ⚠️ Disclaimer
 
 Unofficial fan project, not affiliated with or endorsed by Rec Room Inc. "Rec Room" is a trademark of its respective owner. No game files are included.
+If this server get taken down will be in https://discord.gg/7tjRrZZ8Es
