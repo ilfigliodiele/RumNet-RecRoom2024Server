@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="image_4ac06e7c.jpg" alt="RecRum Banner" width="100%">
+</p>
+
 # 🎮 RumNet
 
 Open-source server emulator for Rec Room 2024 builds, made for preservation. 🕹️
