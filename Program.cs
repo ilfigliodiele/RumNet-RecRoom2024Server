@@ -7,7 +7,7 @@ app.Use(async (ctx, next) =>
     Console.WriteLine($"{ctx.Response.StatusCode} {ctx.Request.Method} {ctx.Request.Path}{ctx.Request.QueryString}");
 });
 
-// Elenco dei servizi (nomi presi da RecFlare): tutti puntano a questo server.
+// Elenco dei servizi (nomi presi da RecRum 2023): tutti puntano a questo server.
 string[] services =
 {
     "Accounts",
